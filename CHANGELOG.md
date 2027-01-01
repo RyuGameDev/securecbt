@@ -19,6 +19,7 @@
 
 - Menambahkan seeder demonstrasi, pengujian MySQL, Playwright, tes permintaan serentak, pengukuran beban dan pengujian JVM.
 - Memperbaiki konflik transaksi saat mulai dan membuka akses, penanganan simpan berulang, pemulihan setelah pengumpulan serta tampilan layar sempit.
+- Menyesuaikan ukuran kolom Excel, pengulangan identitas ketika dicetak, pemisah desimal PDF dan ruang tanda tangan untuk berita acara.
 - Menyediakan [hasil dan keterbatasan](docs/TESTING.md), [panduan pemasangan](docs/DEPLOYMENT.md), [pemulihan](docs/BACKUP_RESTORE.md) dan [pilot sekolah](docs/PILOT.md).
 
 Versi ini ditujukan untuk pengujian teknis. Validasi perangkat, klien resmi, kunci rilis sekolah dan infrastruktur sasaran masih diperlukan.

@@ -7,7 +7,7 @@ use Dompdf\Options;
 
 final class Printable
 {
-    public function report(string $filename, string $title, array $headers, iterable $rows, array $summary = [], ?string $notes = null)
+    public function report(string $filename, string $title, array $headers, iterable $rows, array $summary = [], ?string $notes = null, array $signatures = [])
     {
         $options = new Options;
         $options->setChroot(public_path('branding'));
@@ -23,7 +23,7 @@ final class Printable
             $mime = pathinfo($path, PATHINFO_EXTENSION) === 'svg' ? 'image/svg+xml' : mime_content_type($path);
             $logo = 'data:'.$mime.';base64,'.base64_encode(file_get_contents($path));
         }
-        $pdf->loadHtml(view('reports.print', compact('logo', 'title', 'summary', 'rows', 'headers', 'notes'))->render(), 'UTF-8');
+        $pdf->loadHtml(view('reports.print', compact('logo', 'title', 'summary', 'rows', 'headers', 'notes', 'signatures'))->render(), 'UTF-8');
         $pdf->render();
         $pdf->getCanvas()->page_text(735, 560, '{PAGE_NUM} / {PAGE_COUNT}', $pdf->getFontMetrics()->getFont('DejaVu Sans'), 8);
 

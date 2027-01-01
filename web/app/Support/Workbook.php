@@ -39,14 +39,18 @@ final class Workbook
                         $sheet->mergeCells("A2:{$last}2");
                     }
                     $sheet->getStyle('A1')->getFont()->setSize(15)->setBold(true);
-                    $sheet->getRowDimension(1)->setRowHeight(24);
-                    $sheet->getRowDimension(2)->setRowHeight(21);
                 }
+                $widths = [];
                 foreach ($headers as $col => $label) {
                     $letter = Coordinate::stringFromColumnIndex($col + 1);
                     $sheet->setCellValueExplicit($letter.$head, $label, DataType::TYPE_STRING);
-                    $sheet->getColumnDimension($letter)->setWidth(min(46, max(15, mb_strlen($label) + 5,
-                        preg_match('/nama|pelajaran|judul|materi|jawaban|soal|uraian|pembahasan|kesalahan/i', $label) ? 32 : 0)));
+                    $widths[$col] = min(52, max(mb_strwidth($label) + 6, match (true) {
+                        $label === 'Indikator' => 29,
+                        $label === 'Hasil' && count($headers) === 2 => 51,
+                        preg_match('/^(waktu|hadir|tanggal)/i', $label) === 1 => 24,
+                        preg_match('/nama|pelajaran|judul|materi|jawaban|soal|uraian|pembahasan|kesalahan|alasan|catatan|pengawas|distribusi/i', $label) === 1 => 32,
+                        default => 15,
+                    }));
                     if (in_array($col, $textColumns, true)) {
                         $sheet->getStyle($letter.'1:'.$letter.'1048576')->getNumberFormat()->setFormatCode(NumberFormat::FORMAT_TEXT);
                     }
@@ -61,6 +65,7 @@ final class Workbook
                 $line = $head;
                 foreach ($rows as $row) {
                     $line++;
+                    $height = 1;
                     foreach (array_values((array) $row) as $index => $value) {
                         if ($value === null) {
                             continue;
@@ -68,13 +73,46 @@ final class Workbook
                         $cell = Coordinate::stringFromColumnIndex($index + 1).$line;
                         $numeric = ! in_array($index, $textColumns, true) && (is_int($value) || is_float($value));
                         $sheet->setCellValueExplicit($cell, $numeric ? $value : (string) $value, $numeric ? DataType::TYPE_NUMERIC : DataType::TYPE_STRING);
+                        if ($caption && ! $numeric) {
+                            // Ukur sambil menulis agar tidak perlu membaca ulang seluruh lembar.
+                            $text = (string) $value;
+                            $size = mb_strwidth($text);
+                            $widths[$index] = min(52, max($widths[$index], $size + 3));
+                            if ($size > 49 || str_contains($text, "\n")) {
+                                $sheet->getStyle($cell)->getAlignment()->setWrapText(true)->setVertical('center');
+                                $lines = array_sum(array_map(fn ($part) => max(1, (int) ceil(mb_strwidth($part) / 43)), explode("\n", $text)));
+                                $height = max($height, $lines);
+                            }
+                        }
                         if ($numeric && is_float($value)) {
                             $sheet->getStyle($cell)->getNumberFormat()->setFormatCode('0.00');
                         }
                     }
+                    if ($caption && $height > 1) {
+                        $sheet->getRowDimension($line)->setRowHeight(min(400, 17 * $height));
+                    }
+                }
+                foreach ($widths as $index => $width) {
+                    $sheet->getColumnDimension(Coordinate::stringFromColumnIndex($index + 1))->setWidth($width);
+                }
+                if ($caption) {
+                    $sheet->getStyle('A1:A2')->getAlignment()->setWrapText(true)->setVertical('center');
+                    $sheet->getStyle('A1')->getFont()->getColor()->setRGB(ltrim(config('school.primary'), '#'));
+                    $chars = max(15, (int) (array_sum($widths) * 0.85));
+                    $sheet->getRowDimension(1)->setRowHeight(min(400, 24 * max(1, ceil(mb_strwidth(config('school.name')) * 1.5 / $chars))));
+                    $sheet->getRowDimension(2)->setRowHeight(min(400, 21 * max(1, ceil(mb_strwidth($caption) / $chars))));
                 }
                 $sheet->setAutoFilter("A{$head}:{$last}".max($line, $head + 1));
-                $sheet->getPageSetup()->setOrientation(PageSetup::ORIENTATION_LANDSCAPE)->setFitToWidth(1)->setFitToHeight(0)->setRowsToRepeatAtTopByStartAndEnd(1, $head);
+                $wide = $caption && count($headers) > 15;
+                $paper = $sheet->getPageSetup()->setPaperSize(PageSetup::PAPERSIZE_A4)
+                    ->setOrientation(PageSetup::ORIENTATION_LANDSCAPE)->setFitToWidth($wide ? 3 : 1)
+                    ->setFitToHeight(0)->setRowsToRepeatAtTopByStartAndEnd(1, $head);
+                if ($wide) {
+                    $paper->setColumnsToRepeatAtLeftByStartAndEnd('A', 'D');
+                }
+                if ($caption) {
+                    $paper->setPrintArea("A1:{$last}{$line}");
+                }
                 $sheet->getHeaderFooter()->setOddFooter('&L'.str_replace('&', '&&', config('school.name')).'&R&P / &N');
             }
             $book->setActiveSheetIndex(0);

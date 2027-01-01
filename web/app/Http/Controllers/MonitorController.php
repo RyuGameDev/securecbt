@@ -118,7 +118,7 @@ final class MonitorController extends Controller
         $summary = $this->roster->totals($exam);
         $items = $this->roster->export($exam);
         $rows = $items->map(fn ($p) => [$p->nis, $p->name, $p->classroom, $p->number, $p->attendance_at ?? 'Belum hadir',
-            $p->platform.' '.$p->client_version, $p->verified, $p->label, $p->progress, $p->extra_minutes ?? 0, (int) $p->violations]);
+            trim($p->platform.' '.$p->client_version), $p->verified, $p->label, $p->progress, $p->extra_minutes ?? 0, (int) $p->violations]);
         $room = DB::table('exam_rooms')->where('id', $exam->exam_room_id)->value('name');
         $heading = 'Berita acara · '.$exam->title.' · '.$room.' · '.$exam->starts_at->format('d/m/Y H:i').' – '.$exam->ends_at->format('d/m/Y H:i');
         $labels = ['NIS', 'Nama', 'Kelas', 'No. peserta', 'Hadir', 'Klien', 'Verifikasi', 'Status', 'Progres', 'Tambahan (menit)', 'Pelanggaran'];
@@ -131,7 +131,7 @@ final class MonitorController extends Controller
             $log = $notes->map(fn ($row) => implode(' · ', array_filter($row, fn ($s) => $s !== null)))->implode("\n");
 
             return $print->report('berita-acara', $heading, $labels, $rows, $stats,
-                "Catatan pengawas\n".($log ?: 'Tidak ada catatan.')."\n\nTanda tangan pengawas _______________________     Penanggung jawab _______________________");
+                "Catatan pengawas\n".($log ?: 'Tidak ada catatan.'), ['Pengawas ruang', 'Penanggung jawab']);
         }
         $events = DB::table('security_events as e')->join('exam_attempts as a', 'a.id', '=', 'e.exam_attempt_id')
             ->join('exam_participants as p', 'p.id', '=', 'a.exam_participant_id')->where('a.exam_id', $exam->id)

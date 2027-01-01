@@ -87,6 +87,12 @@ class GradingTest extends ExamTestCase
             $this->assertSame(6, $book->getSheetCount());
             $sheet = $book->getSheetByName('Daftar nilai');
             $this->assertSame('A4', $sheet->getFreezePane());
+            $this->assertGreaterThanOrEqual(24, $sheet->getColumnDimension('S')->getWidth());
+            $this->assertGreaterThanOrEqual(24, $sheet->getColumnDimension('T')->getWidth());
+            $this->assertSame(['A', 'D'], $sheet->getPageSetup()->getColumnsToRepeatAtLeft());
+            $this->assertSame(3, $sheet->getPageSetup()->getFitToWidth());
+            $this->assertGreaterThanOrEqual(49, $book->getSheetByName('Ringkasan')->getColumnDimension('B')->getWidth());
+            $this->assertSame('A1:Z'.$sheet->getHighestDataRow(), $sheet->getPageSetup()->getPrintArea());
             $this->assertSame('00001', $book->getSheetByName('Perlu remedial')->getCell('B4')->getValue());
             $this->assertSame('s', $sheet->getCell('B4')->getDataType());
             $this->assertSame(92.86, $book->getSheetByName('Perlu remedial')->getCell('P4')->getValue());
@@ -122,7 +128,7 @@ class GradingTest extends ExamTestCase
         $report = app(Report::class);
         $people = $report->roster($report->exams($s->teacher, [])->get());
         $this->assertNull($report->analysis($people)[0]['discrimination']);
-        $this->assertSame(1,$report->summary($people)['Distribusi 0–<20%']);
-        $this->assertEquals(0,$a->refresh()->score);
+        $this->assertSame(1, $report->summary($people)['Distribusi 0–<20%']);
+        $this->assertEquals(0, $a->refresh()->score);
     }
 }

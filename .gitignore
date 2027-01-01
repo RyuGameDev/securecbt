@@ -39,3 +39,21 @@ tests/load-results*.json
 **/audit-results/
 **/*.bak
 **/.phpunit.cache/
+
+# Ekspor dan kredensial lokal
+*.pfx
+*.pkcs12
+*.dpapi
+*.pdf
+**/auth.json
+**/akun.json
+**/demo.json
+**/keystore.properties
+**/signing.properties
+**/secrets.properties
+**/sentry.properties
+**/.netrc
+**/id_rsa
+**/id_ed25519
+**/google-services.json
+**/.envrc

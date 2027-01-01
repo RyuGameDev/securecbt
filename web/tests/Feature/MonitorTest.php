@@ -5,6 +5,7 @@ namespace Tests\Feature;
 use App\Services\Monitoring\Roster;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
+use PhpOffice\PhpSpreadsheet\IOFactory;
 use Tests\ExamTestCase;
 
 final class MonitorTest extends ExamTestCase
@@ -48,22 +49,55 @@ final class MonitorTest extends ExamTestCase
         $this->get($watch.'/percobaan/'.$a->id)->assertOk()->assertDontSee('Konfirmasi tindakan');
     }
 
+    public function test_printed_report_formats_scores_and_escapes_text_without_changing_identifiers(): void
+    {
+        $document = view('reports.print', [
+            'logo' => null, 'title' => 'Asesmen awal', 'headers' => ['NIS', 'Nilai'],
+            'rows' => [['000321', 71.5], ['000322', null]], 'summary' => ['Rata-rata (%)' => 71.5],
+            'notes' => '<strong>Catatan</strong>', 'signatures' => ['Pengawas ruang', 'Penanggung jawab'],
+        ])->render();
+
+        $this->assertSame(2, substr_count($document, '71,50'));
+        $this->assertStringContainsString('000321', $document);
+        $this->assertStringContainsString('—', $document);
+        $this->assertStringContainsString('&lt;strong&gt;Catatan&lt;/strong&gt;', $document);
+        $this->assertStringContainsString('Penanggung jawab', $document);
+    }
+
     public function test_exports_and_proctor_boundaries(): void
     {
         $s = $this->school();
         $e = $this->exam($s, [$this->createQuestion($s, 'essay')]);
         $a = $this->startExam($s, $e);
         $watch = '/pengawasan/'.$e->id;
-        $this->loginAs($s->proctor)->post($watch.'/catatan', ['reason' => 'Perangkat cadangan tersedia.'])->assertSessionHasNoErrors();
+        $note = 'Perangkat cadangan tersedia di meja pengawas untuk peserta yang memerlukan penggantian.';
+        $this->loginAs($s->proctor)->post($watch.'/catatan', ['reason' => $note])->assertSessionHasNoErrors();
         $this->postJson($watch.'/percobaan/'.$a->id, ['reason' => 'Pemeriksaan oleh pengawas', 'confirm' => 1, 'action' => 'lock', 'generation' => 0])->assertOk();
         $this->get($watch.'/percobaan/'.$a->id)->assertOk()->assertSee('Dikunci oleh pengawas')->assertSee('Terbitkan kode buka');
         $this->get($watch.'?status=LOCKED')->assertOk()->assertSee($s->student->nis);
         $xlsx = $this->get($watch.'/berita-acara/xlsx')->assertOk()->streamedContent();
         $this->assertStringStartsWith('PK', $xlsx);
+        $file = tempnam(sys_get_temp_dir(), 'hadir');
+        try {
+            file_put_contents($file, $xlsx);
+            $book = IOFactory::load($file);
+            $attendees = $book->getSheetByName('Daftar hadir');
+            $this->assertGreaterThanOrEqual(24, $attendees->getColumnDimension('E')->getWidth());
+            $this->assertSame('s', $attendees->getCell('A4')->getDataType());
+            $this->assertSame($s->student->nis, $attendees->getCell('A4')->getValue());
+            $log = $book->getSheetByName('Catatan');
+            $row = collect($log->rangeToArray('A1:F'.$log->getHighestDataRow()))->search(fn ($cells) => ($cells[4] ?? null) === $note);
+            $this->assertNotFalse($row);
+            $this->assertTrue($log->getStyle('E'.($row + 1))->getAlignment()->getWrapText());
+            $this->assertGreaterThan(20, $log->getRowDimension($row + 1)->getRowHeight());
+            $book->disconnectWorksheets();
+        } finally {
+            unlink($file);
+        }
         $pdf = $this->get($watch.'/berita-acara/pdf')->assertOk()->getContent();
         $this->assertStringStartsWith('%PDF', $pdf);
         $this->loginAs($s->teacher)->get($watch.'/berita-acara/xlsx')->assertForbidden();
         $this->loginAs($this->account('pengawas'))->get($watch.'/berita-acara/pdf')->assertForbidden();
-        $this->loginAs($s->student)->post($watch.'/token',['confirm' => 1])->assertForbidden();
+        $this->loginAs($s->student)->post($watch.'/token', ['confirm' => 1])->assertForbidden();
     }
 }

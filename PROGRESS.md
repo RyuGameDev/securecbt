@@ -55,9 +55,12 @@ Regresi PHPUnit menggunakan MySQL 8.4.13 berhasil dengan 55 tes, 960 asersi. Mel
 Data demo, alur lintas peran, aksesibilitas, pengujian simultan, simulasi pemulihan dan penyusunan panduan.
 
 ### Verifikasi integrasi
-PHPUnit lulus 64 tes dengan 1.109 asersi. Playwright lulus tujuh tes yang mencakup alur empat peran, jaringan terputus, simpan ulang, pemulihan sesi dan audit tata letak pada empat lebar. Sebelas tes JVM lulus. APK QA bertanda tangan berhasil diverifikasi. Lint debug melaporkan 11 peringatan dan nol galat.
+PHPUnit lulus 65 tes dengan 1.130 asersi. Playwright lulus tujuh tes yang mencakup alur empat peran, jaringan terputus, simpan ulang, pemulihan sesi dan audit tata letak pada empat lebar. Sebelas tes JVM lulus. APK QA bertanda tangan berhasil diverifikasi. Lint debug melaporkan 11 peringatan dan nol galat.
 
 Simulasi pemulihan dan pemasangan lokal dari arsip berhasil. Uji beban lonjakan mencakup 30, 100, 300 dan 500 peserta. Skenario bertahap mencakup 30 dan 100 peserta. Lonjakan 500 melewati toleransi waktu klien. Lihat [hasil lengkap](docs/TESTING.md) dan [metrik](docs/PERFORMANCE.md).
+
+### Verifikasi laporan
+Hasil pengunduhan sintetis untuk 17 peserta diperiksa pada sembilan lembar XLSX, satu CSV dan dua PDF. Jarak tabel cetak, lebar identitas dan jam, pembungkusan catatan, format angka serta tempat tanda tangan telah diperbaiki. Pemeriksaan ulang mencakup nol awal, hasil per siswa dan statistik.
 
 ### Keputusan
 Penggunaan dibatasi untuk demonstrasi dan validasi teknis. Perangkat fisik Android, emulator, SEB resmi, bot Telegram nyata dan hosting sekolah masih NOT TESTED. Ikuti [pemeriksaan perangkat](docs/DEVICE_CHECKLIST.md) dan [tahapan pilot](docs/PILOT.md) sebelum keputusan operasional.

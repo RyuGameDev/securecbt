@@ -20,4 +20,6 @@ Analisis butir memakai percobaan pertama yang selesai per peserta pada versi soa
 
 Ekspor rinci memuat jawaban siswa dan hanya tersedia bagi pengajar yang memiliki ujian. Penerima bertanggung jawab menjaga kerahasiaannya. Gunakan XLSX bila format teks NIS dan NISN harus dipertahankan oleh Excel. Saat membuka CSV, impor kolom identitas sebagai teks.
 
+Untuk laporan cetak singkat gunakan PDF A4 lanskap dengan ringkasan di atas tabel. Berkas XLSX mengulang baris judul pada setiap halaman. Saat mencetak daftar nilai yang lebar, gunakan pratinjau cetak. Pengaturan bawaan membagi lebar tabel hingga tiga halaman dengan empat kolom identitas pertama berulang. Sel panjang dapat dibaca melalui bilah rumus meski panjang teks melebihi tinggi baris yang didukung aplikasi lembar kerja.
+
 Rujukan alur kerja meliputi [koreksi manual](https://docs.moodle.org/en/Quiz_manual_grading_report) dan [laporan statistik Moodle](https://docs.moodle.org/en/Quiz_statistics_report). Formula dan batasan di atas mendefinisikan perilaku aplikasi ini.

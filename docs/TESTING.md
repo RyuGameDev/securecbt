@@ -6,7 +6,7 @@
 
 | Pemeriksaan | Hasil teramati | Cara mengulang |
 |---|---|---|
-| Laravel dan MySQL | 64 tes lulus dengan 1.109 asersi. Pint lulus. | [Persiapan web](../web/README.md), `php artisan test`, `php vendor/bin/pint --test` |
+| Laravel dan MySQL | 65 tes lulus dengan 1.130 asersi. Pint lulus. | [Persiapan web](../web/README.md), `php artisan test`, `php vendor/bin/pint --test` |
 | Aset dan tampilan | Vite serta kompilasi Blade berhasil. | `npm ci`, `npm run build`, `php artisan view:cache` |
 | Chromium dan Playwright | 7 tes lulus termasuk empat peran, pengerjaan dan koreksi. | [Petunjuk E2E](../tests/README.md) |
 | Permintaan serentak | Dua sesi klien diuji pada mulai, simpan, kunci, buka dan kumpulkan. Satu percobaan, satu versi jawaban, satu penyerahan. | `node load/races.mjs` dari direktori tests |
@@ -36,6 +36,12 @@ Periksa asersi langsung di [tes aplikasi](../web/tests) saat mengubah sebuah atu
 Playwright menguji sesi, CSRF dan pemisahan hak, lalu menggunakan akun sintetis terpisah untuk membuat soal dengan gambar dan rumus, menjadwalkan ujian, menjawab, menyimulasikan kehilangan koneksi, memutus respons sesudah server berhasil menyimpan, memulihkan simpan secara idempoten, memuat ulang, mengunci dan membuka akses, menilai esai, memublikasikan dan mengunduh nilai. Nilai akhir yang diperiksa adalah 100.
 
 Tata letak diperiksa pada 31 halaman/konteks di lebar 360, 768, 1.366 dan 1.920 piksel. Pada [124 pengukuran](../tests/results/layout.json), tidak ditemukan luapan halaman melewati toleransi 1 piksel. Axe-core memeriksa kelompok aturan WCAG 2.0 dan 2.1 tingkat A dan AA pada dua lebar, ditambah tujuh soal dan bukti pengumpulan. Tidak ada pelanggaran yang terdeteksi pada lingkup tersebut. Pengujian otomatis tetap perlu dilengkapi navigasi keyboard, pembaca layar, pembesaran, berbagai masukan, teks panjang, perubahan orientasi serta pengamatan guru dan siswa.
+
+## Ekspor untuk guru dan pengawas
+
+Dua laporan dan sebuah CSV diunduh lewat akun guru dan pengawas pada server demo. Pembacaan terpisah menggunakan pustaka spreadsheet memeriksa lima lembar nilai dan empat lembar berita acara. Tujuh belas NIS dan NISN berawalan nol, data kehadiran, skor per siswa, 13 peserta remedial, rata-rata 65,69 dan median 66,67 cocok dengan data contoh. Pemeriksaan juga memverifikasi tipe angka, daftar siswa, nihil rumus atau galat sel tak terduga dalam rentang contoh, serta kecocokan nilai akhir dan identitas terhadap CSV.
+
+Kedua PDF dirender dan diperiksa secara visual. Pada contoh kelas ini, seluruh 17 baris muat di satu halaman A4 lanskap tiap laporan, termasuk ruang tanda tangan pada berita acara. Panjang nama, catatan, ukuran kelas, kop sekolah dan jenis pencetak dapat memengaruhi tata letak. Uji cetak fisik dan pembukaan langsung di Microsoft Excel pada komputer sekolah masih diperlukan.
 
 ## Pemulihan dan simulasi hosting
 
