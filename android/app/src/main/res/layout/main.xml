@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/container" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:id="@+id/browserHost" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <ScrollView android:id="@+id/setup" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:fillViewport="true" android:background="#F4F7FA">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+            android:gravity="center_vertical" android:padding="28dp">
+            <ImageView android:layout_width="64dp" android:layout_height="72dp" android:importantForAccessibility="no" android:src="@drawable/ic_school" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp"
+                android:text="@string/title" android:textColor="#142F46" android:textSize="28sp" android:textStyle="bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/intro"
+                android:layout_marginTop="10dp" android:textColor="#43586A" android:textSize="16sp" android:lineSpacingExtra="3dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:labelFor="@id/server"
+                android:text="@string/server_label" android:layout_marginTop="30dp" android:textSize="15sp" android:textStyle="bold" android:textColor="#142F46"/>
+            <EditText android:id="@+id/server" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="54dp" android:singleLine="true" android:inputType="textUri"
+                android:importantForAutofill="no" android:imeOptions="actionDone" android:maxLength="256" android:textSize="16sp"/>
+            <Button android:id="@+id/check" style="@style/Action" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/check" android:layout_marginTop="20dp"/>
+            <Button android:id="@+id/scan" style="@style/Plain" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/scan"/>
+            <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#43586A"
+                android:layout_marginTop="18dp" android:accessibilityLiveRegion="polite" android:textSize="14sp"/>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:id="@+id/cover"
+        android:visibility="gone" android:background="#F4F7FA" android:gravity="center" android:padding="28dp" android:clickable="true"
+        android:focusable="true" android:orientation="vertical">
+        <ImageView android:layout_width="52dp" android:layout_height="60dp" android:importantForAccessibility="no" android:src="@drawable/ic_school"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/covered"
+            android:textSize="22sp" android:textStyle="bold" android:textColor="#142F46" android:layout_marginTop="20dp"/>
+        <TextView android:id="@+id/coverText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/offline" android:textColor="#43586A" android:textSize="16sp" android:gravity="center" android:layout_marginTop="8dp"/>
+        <Button android:id="@+id/reload" style="@style/Action" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/reload" android:layout_marginTop="20dp"/>
+        <Button android:id="@+id/change" style="@style/Plain" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/change"/>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,2 @@
+# Android
+Ikuti aturan induk. Gunakan Kotlin, Java 17, API 26–36 dan origin HTTPS yang dikonfirmasi pengguna. Jangan membuat jembatan WebView untuk origin bebas atau frame anak. Gunakan Android Keystore untuk kunci privat, simpan antrean insiden terenkripsi dan batasi izin. Tanda tangan rilis hanya dengan keystore eksternal milik pengelola. Uji unit dan lint sebelum build. Bedakan bukti unit, emulator, dan perangkat fisik.

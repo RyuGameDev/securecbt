@@ -1,0 +1,29 @@
+<resources>
+    <string name="title">Hubungkan sekolah</string>
+    <string name="intro">Masukkan alamat resmi yang diberikan pengawas atau pindai kode QR pada halaman aplikasi sekolah.</string>
+    <string name="server_label">Alamat server sekolah (https://)</string>
+    <string name="check">Periksa alamat</string>
+    <string name="checking">Memeriksa identitas sekolah…</string>
+    <string name="scan">Pindai kode QR</string>
+    <string name="prompt">Arahkan kamera ke kode QR sekolah</string>
+    <string name="enter">Buka halaman masuk</string>
+    <string name="cancel">Batal</string>
+    <string name="change">Ganti sekolah</string>
+    <string name="school_confirm">Konfirmasi sekolah</string>
+    <string name="school_info">%1$s\n%2$s\n%3$s\n\nCocokkan alamat dengan petunjuk pengawas sebelum memasukkan data akun.</string>
+    <string name="compatibility">Versi %1$s · Android %2$s\nSambungan aman tersedia. Verifikasi kunci perangkat dilakukan saat memulai ujian.</string>
+    <string name="unsupported">Perbarui Android System WebView. Perangkat harus mendukung pesan WebView yang dibatasi ke domain sekolah.</string>
+    <string name="invalid">Alamat tidak valid. Gunakan alamat HTTPS sekolah tanpa nama pengguna, jalur atau parameter tambahan.</string>
+    <string name="unavailable">Identitas sekolah belum dapat diperiksa. Periksa alamat, tanggal perangkat, sertifikat, dan koneksi internet.</string>
+    <string name="update">Versi ini tidak lagi diizinkan. Unduh versi terbaru dari halaman aplikasi sekolah.</string>
+    <string name="managed">Sekolah mensyaratkan perangkat terkelola. Hubungi pengawas untuk menggunakan perangkat yang telah disiapkan.</string>
+    <string name="covered">Soal disembunyikan</string>
+    <string name="offline">Periksa koneksi dan kembali ke aplikasi. Waktu ujian tetap berjalan.</string>
+    <string name="reload">Hubungkan kembali</string>
+    <string name="exam_active">Ujian masih berlangsung. Gunakan tombol pada halaman ujian.</string>
+    <string name="blocked">Tautan atau unduhan ini tidak diizinkan dalam peramban ujian.</string>
+    <string name="storage_error">Penyimpanan kunci tidak tersedia. Hubungi pengawas untuk pemulihan sesi.</string>
+    <string name="exit_prompt">Keluar dari akun dan kembali ke pemilihan sekolah?</string>
+    <string name="exit">Keluar</string>
+    <string name="invalid_session">Sesi perlu diperiksa pengawas. Masuk kembali dan minta kode pindah jika diperlukan.</string>
+</resources>

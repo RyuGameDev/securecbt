@@ -1,0 +1,12 @@
+# Membuka paket instalasi
+
+**Arsip ini hanya untuk lingkungan yang telah disetujui.** Paket berisi aplikasi web, vendor produksi dan aset frontend siap pakai. Server ini memerlukan konfigurasi sekolah sebelum bisa digunakan. Jangan mengunggah arsip sumber, akun uji, konfigurasi komputer pengembangan, data pengujian atau APK QA ke hosting.
+
+1. Baca [pemasangan cPanel](docs/DEPLOYMENT.md) dan periksa PHP, ekstensi, basis data, batas proses, cron, HTTPS dan ruang penyimpanan. Verifikasi SHA-256 arsip terhadap daftar rilis yang diperoleh dari sumber tepercaya.
+2. Ekstrak satu kali di luar document root. Untuk contoh jalur dalam panduan, ekstrak di direktori akun sehingga terbentuk `/home/akun/cbt/web`, bukan `/home/akun/cbt/cbt/web`. Bila direktori tujuan sudah ada, siapkan folder rilis baru. Jangan menimpa situs aktif.
+3. Arahkan domain khusus ke `cbt/web/public`. Jika hosting mengharuskan `public_html`, ikuti petunjuk alternatif dan gunakan `deploy/cpanel/index.php`. Hanya isi direktori publik dan index yang sesuai boleh diakses web. Jangan meletakkan ZIP, .env, vendor, storage, dokumen atau kode privat di direktori publik.
+4. Pada instalasi kosong, salin `web/.env.example` ke `web/.env`. Contoh dalam paket ini memakai mode produksi, debug mati, cookie aman, domain .invalid yang wajib diganti dan mode ketat. Isi APP_URL HTTPS, identitas sekolah, basis data serta kebijakan. Ikuti langkah pembuatan APP_KEY, migrasi dan administrator melalui terminal privat. Tidak ada akun awal, seeder demo maupun installer web dalam paket pemasangan.
+5. Selesaikan inisialisasi, cache dan cron sesuai [panduan](docs/DEPLOYMENT.md). Simpan APP_KEY dan cadangan di tempat terlindungi. Verifikasi domain, header keamanan, aset, login empat peran, berkas privat, kesehatan sistem dan [pemulihan](docs/BACKUP_RESTORE.md).
+6. Siapkan APK bertanda tangan resmi dan/atau profil SEB resmi. Periksa pada perangkat tujuan. Jangan menggunakan APK QA sebagai aplikasi produksi. Gunakan [daftar periksa](docs/DEVICE_CHECKLIST.md) dan [pilot sekolah](docs/PILOT.md). Jangan membuka ujian bernilai tinggi selama masih ada kegagalan kritis atau pengujian yang relevan belum dijalankan.
+
+Petunjuk operasi ada di [panduan administrator](docs/ADMIN_GUIDE.md), [guru](docs/TEACHER_GUIDE.md), [pengawas](docs/PROCTOR_GUIDE.md) dan [siswa](docs/STUDENT_GUIDE.md). Untuk mengembangkan aplikasi atau mengulang tes, gunakan arsip sumber terpisah. Tautan ke kode pengembangan atau pengujian di dokumentasi merujuk ke arsip sumber.

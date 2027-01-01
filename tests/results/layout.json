@@ -1,0 +1,876 @@
+{
+  "browser": "Chromium",
+  "suite": "e2e/layout.spec.mjs",
+  "widthChecks": 124,
+  "axeChecks": 62,
+  "results": [
+    {
+      "role": "public",
+      "path": "/masuk",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "public",
+      "path": "/masuk",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "public",
+      "path": "/masuk",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "public",
+      "path": "/masuk",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "public",
+      "path": "/aplikasi",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "public",
+      "path": "/aplikasi",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "public",
+      "path": "/aplikasi",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "public",
+      "path": "/aplikasi",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/beranda",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/beranda",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/beranda",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/beranda",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/pengguna",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/pengguna",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/pengguna",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/pengguna",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/impor",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/impor",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/impor",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/impor",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/akademik",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/akademik",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/akademik",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/akademik",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/sesi/3",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/sesi/3",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/sesi/3",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/sesi/3",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/keamanan",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/keamanan",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/keamanan",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/keamanan",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/aplikasi",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/aplikasi",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/aplikasi",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/aplikasi",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/sistem",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/sistem",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/sistem",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/sistem",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/audit",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/audit",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/admin/audit",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/admin/audit",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/profil",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/profil",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "developer",
+      "path": "/profil",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "developer",
+      "path": "/profil",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/beranda",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/beranda",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/beranda",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/beranda",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/kelas",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/kelas",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/kelas",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/kelas",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/soal",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/soal",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/soal",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/soal",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/soal/baru",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/soal/baru",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/soal/baru",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/soal/baru",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/soal/pertukaran",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/soal/pertukaran",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/soal/pertukaran",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/soal/pertukaran",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian/baru?assignment=1",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian/baru?assignment=1",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian/baru?assignment=1",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian/baru?assignment=1",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian/1",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian/1",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian/1",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian/1",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian/1/pratinjau",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian/1/pratinjau",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian/1/pratinjau",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/ujian/1/pratinjau",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/nilai",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/nilai",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/nilai",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/nilai",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/nilai/2",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/nilai/2",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "guru",
+      "path": "/guru/nilai/2",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "guru",
+      "path": "/guru/nilai/2",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "pengawas",
+      "path": "/beranda",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "pengawas",
+      "path": "/beranda",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "pengawas",
+      "path": "/beranda",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "pengawas",
+      "path": "/beranda",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "pengawas",
+      "path": "/pengawasan",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "pengawas",
+      "path": "/pengawasan",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "pengawas",
+      "path": "/pengawasan",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "pengawas",
+      "path": "/pengawasan",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "pengawas",
+      "path": "/pengawasan/1",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "pengawas",
+      "path": "/pengawasan/1",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "pengawas",
+      "path": "/pengawasan/1",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "pengawas",
+      "path": "/pengawasan/1",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "siswa",
+      "path": "/beranda",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "siswa",
+      "path": "/beranda",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "siswa",
+      "path": "/beranda",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "siswa",
+      "path": "/beranda",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/jadwal",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/jadwal",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/jadwal",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/jadwal",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/jadwal/1",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/jadwal/1",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/jadwal/1",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/jadwal/1",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/jadwal/3",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/jadwal/3",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/jadwal/3",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/jadwal/3",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/hasil",
+      "width": 1366,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/hasil",
+      "width": 360,
+      "overflowPx": 0,
+      "axeViolations": 0
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/hasil",
+      "width": 768,
+      "overflowPx": 0,
+      "axeViolations": null
+    },
+    {
+      "role": "siswa",
+      "path": "/siswa/hasil",
+      "width": 1920,
+      "overflowPx": 0,
+      "axeViolations": null
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+<x-document title="Keluar dari SEB" body-class="login-page"><main class="container py-5" id="utama"><x-brand/><h1 class="mt-4">Keluar dari Safe Exam Browser</h1><p>Alamat ini digunakan oleh SEB untuk menutup aplikasi. Jika aplikasi masih terbuka, hubungi pengawas.</p><a href="{{ route('student.index') }}">Kembali ke jadwal</a></main></x-document>

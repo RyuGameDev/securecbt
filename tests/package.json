@@ -1,0 +1,15 @@
+{
+  "name": "school-examination-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "e2e": "playwright test",
+    "load": "node load/run.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@playwright/test": "^1.58.0",
+    "mysql2": "^3.18.0",
+    "tough-cookie": "^6.0.0"
+  }
+}

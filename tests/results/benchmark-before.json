@@ -1,0 +1,894 @@
+[
+  {
+    "students": 30,
+    "workers": 4,
+    "opcache": true,
+    "complete": true,
+    "problems": [],
+    "durationSeconds": 22.33,
+    "requests": 847,
+    "errors": 0,
+    "errorPercent": 0,
+    "avgMs": 386.02,
+    "p50Ms": 334.52,
+    "p95Ms": 746.6,
+    "p99Ms": 1525,
+    "maxMs": 1933.93,
+    "statuses": {
+      "200": 813,
+      "302": 34
+    },
+    "requestsPerSecond": 37.93,
+    "maxRequestsInFlight": 31,
+    "cpuHostPercent": 69.23,
+    "cpuHostPeakPercent": 82.44,
+    "logicalCPUs": 6,
+    "hostRamMiB": 16383.48,
+    "initialUsedMiB": 7256.89,
+    "peakUsedMiB": 7318.93,
+    "peakDeltaMiB": 62.04,
+    "db": {
+      "samples": 22,
+      "deadlocks": null,
+      "questions": 20077,
+      "slowThresholdSeconds": 10,
+      "slowQueries": 0,
+      "connections": 847,
+      "peakConnected": 5,
+      "peakRunning": 6
+    },
+    "endpoints": {
+      "formulir": {
+        "requests": 34,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 235.39,
+        "p50Ms": 241.35,
+        "p95Ms": 420.76,
+        "p99Ms": 467.77,
+        "maxMs": 467.77,
+        "statuses": {
+          "200": 34
+        }
+      },
+      "login": {
+        "requests": 34,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 1011.71,
+        "p50Ms": 1039.4,
+        "p95Ms": 1907.62,
+        "p99Ms": 1933.93,
+        "maxMs": 1933.93,
+        "statuses": {
+          "302": 34
+        }
+      },
+      "beranda": {
+        "requests": 34,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 258.43,
+        "p50Ms": 239.05,
+        "p95Ms": 476.18,
+        "p99Ms": 538.32,
+        "maxMs": 538.32,
+        "statuses": {
+          "200": 34
+        }
+      },
+      "monitor": {
+        "requests": 12,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 292.74,
+        "p50Ms": 238.99,
+        "p95Ms": 594.98,
+        "p99Ms": 594.98,
+        "maxMs": 594.98,
+        "statuses": {
+          "200": 12
+        }
+      },
+      "mulai": {
+        "requests": 30,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 643.08,
+        "p50Ms": 624.2,
+        "p95Ms": 1182.72,
+        "p99Ms": 1280.81,
+        "maxMs": 1280.81,
+        "statuses": {
+          "200": 30
+        }
+      },
+      "koneksi": {
+        "requests": 136,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 337.09,
+        "p50Ms": 315.27,
+        "p95Ms": 615.82,
+        "p99Ms": 726.88,
+        "maxMs": 727.94,
+        "statuses": {
+          "200": 136
+        }
+      },
+      "pengawas-lock": {
+        "requests": 8,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 222.35,
+        "p50Ms": 216.49,
+        "p95Ms": 235.97,
+        "p99Ms": 235.97,
+        "maxMs": 235.97,
+        "statuses": {
+          "200": 8
+        }
+      },
+      "pengawas-code": {
+        "requests": 8,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 289.81,
+        "p50Ms": 261.65,
+        "p95Ms": 344.71,
+        "p99Ms": 344.71,
+        "maxMs": 344.71,
+        "statuses": {
+          "200": 8
+        }
+      },
+      "buka": {
+        "requests": 8,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 300.4,
+        "p50Ms": 271.84,
+        "p95Ms": 444.47,
+        "p99Ms": 444.47,
+        "maxMs": 444.47,
+        "statuses": {
+          "200": 8
+        }
+      },
+      "soal": {
+        "requests": 210,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 403.68,
+        "p50Ms": 388.32,
+        "p95Ms": 713.38,
+        "p99Ms": 745.96,
+        "maxMs": 750.46,
+        "statuses": {
+          "200": 210
+        }
+      },
+      "gambar": {
+        "requests": 90,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 151.93,
+        "p50Ms": 155.53,
+        "p95Ms": 269.82,
+        "p99Ms": 353.8,
+        "maxMs": 353.8,
+        "statuses": {
+          "200": 90
+        }
+      },
+      "simpan": {
+        "requests": 210,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 414.37,
+        "p50Ms": 405.76,
+        "p95Ms": 737.45,
+        "p99Ms": 758.28,
+        "maxMs": 843.07,
+        "statuses": {
+          "200": 210
+        }
+      },
+      "kirim-ulang": {
+        "requests": 3,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 466.25,
+        "p50Ms": 471.58,
+        "p95Ms": 675.56,
+        "p99Ms": 675.56,
+        "maxMs": 675.56,
+        "statuses": {
+          "200": 3
+        }
+      },
+      "kumpulkan": {
+        "requests": 30,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 458.66,
+        "p50Ms": 438.55,
+        "p95Ms": 833.55,
+        "p99Ms": 837.06,
+        "maxMs": 837.06,
+        "statuses": {
+          "200": 30
+        }
+      }
+    }
+  },
+  {
+    "students": 100,
+    "workers": 4,
+    "opcache": true,
+    "complete": true,
+    "problems": [],
+    "durationSeconds": 65.56,
+    "requests": 2686,
+    "errors": 0,
+    "errorPercent": 0,
+    "avgMs": 1180.12,
+    "p50Ms": 1075.34,
+    "p95Ms": 2390.53,
+    "p99Ms": 3804.18,
+    "maxMs": 5021.58,
+    "statuses": {
+      "200": 2582,
+      "302": 104
+    },
+    "requestsPerSecond": 40.97,
+    "maxRequestsInFlight": 101,
+    "cpuHostPercent": 76.56,
+    "cpuHostPeakPercent": 98.4,
+    "logicalCPUs": 6,
+    "hostRamMiB": 16383.48,
+    "initialUsedMiB": 7298.72,
+    "peakUsedMiB": 7394.38,
+    "peakDeltaMiB": 95.66,
+    "db": {
+      "samples": 65,
+      "deadlocks": null,
+      "questions": 63740,
+      "slowThresholdSeconds": 10,
+      "slowQueries": 0,
+      "connections": 2686,
+      "peakConnected": 5,
+      "peakRunning": 6
+    },
+    "endpoints": {
+      "formulir": {
+        "requests": 104,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 678.61,
+        "p50Ms": 682.76,
+        "p95Ms": 1249.09,
+        "p99Ms": 1300.36,
+        "maxMs": 1321.72,
+        "statuses": {
+          "200": 104
+        }
+      },
+      "login": {
+        "requests": 104,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 2509.47,
+        "p50Ms": 2391.12,
+        "p95Ms": 4817.56,
+        "p99Ms": 5012.61,
+        "maxMs": 5021.58,
+        "statuses": {
+          "302": 104
+        }
+      },
+      "beranda": {
+        "requests": 104,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 867.95,
+        "p50Ms": 838.51,
+        "p95Ms": 1601.74,
+        "p99Ms": 1644.1,
+        "maxMs": 1705.67,
+        "statuses": {
+          "200": 104
+        }
+      },
+      "monitor": {
+        "requests": 24,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 714.83,
+        "p50Ms": 401.79,
+        "p95Ms": 1620.59,
+        "p99Ms": 2206.76,
+        "maxMs": 2206.76,
+        "statuses": {
+          "200": 24
+        }
+      },
+      "mulai": {
+        "requests": 100,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 1633.23,
+        "p50Ms": 1605.56,
+        "p95Ms": 2936.4,
+        "p99Ms": 3059.16,
+        "maxMs": 3157.01,
+        "statuses": {
+          "200": 100
+        }
+      },
+      "koneksi": {
+        "requests": 416,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 1149.27,
+        "p50Ms": 1150.56,
+        "p95Ms": 2133.05,
+        "p99Ms": 2330.07,
+        "maxMs": 2417.74,
+        "statuses": {
+          "200": 416
+        }
+      },
+      "pengawas-lock": {
+        "requests": 8,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 180.56,
+        "p50Ms": 176.7,
+        "p95Ms": 199.85,
+        "p99Ms": 199.85,
+        "maxMs": 199.85,
+        "statuses": {
+          "200": 8
+        }
+      },
+      "pengawas-code": {
+        "requests": 8,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 287.6,
+        "p50Ms": 275.76,
+        "p95Ms": 393.39,
+        "p99Ms": 393.39,
+        "maxMs": 393.39,
+        "statuses": {
+          "200": 8
+        }
+      },
+      "buka": {
+        "requests": 8,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 274.25,
+        "p50Ms": 195.91,
+        "p95Ms": 369.04,
+        "p99Ms": 369.04,
+        "maxMs": 369.04,
+        "statuses": {
+          "200": 8
+        }
+      },
+      "soal": {
+        "requests": 700,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 1256.99,
+        "p50Ms": 1252.11,
+        "p95Ms": 2255.08,
+        "p99Ms": 2423.51,
+        "maxMs": 2564.61,
+        "statuses": {
+          "200": 700
+        }
+      },
+      "gambar": {
+        "requests": 300,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 409.09,
+        "p50Ms": 412.8,
+        "p95Ms": 691.2,
+        "p99Ms": 759.98,
+        "maxMs": 815.44,
+        "statuses": {
+          "200": 300
+        }
+      },
+      "simpan": {
+        "requests": 700,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 1298.72,
+        "p50Ms": 1308.98,
+        "p95Ms": 2316.18,
+        "p99Ms": 2491.05,
+        "maxMs": 2602.84,
+        "statuses": {
+          "200": 700
+        }
+      },
+      "kirim-ulang": {
+        "requests": 10,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 1439.78,
+        "p50Ms": 1359.14,
+        "p95Ms": 2393.28,
+        "p99Ms": 2393.28,
+        "maxMs": 2393.28,
+        "statuses": {
+          "200": 10
+        }
+      },
+      "kumpulkan": {
+        "requests": 100,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 1573.3,
+        "p50Ms": 1589.59,
+        "p95Ms": 2766.26,
+        "p99Ms": 2869.86,
+        "maxMs": 2871.51,
+        "statuses": {
+          "200": 100
+        }
+      }
+    }
+  },
+  {
+    "students": 300,
+    "workers": 4,
+    "opcache": true,
+    "complete": true,
+    "problems": [],
+    "durationSeconds": 203.67,
+    "requests": 7914,
+    "errors": 0,
+    "errorPercent": 0,
+    "avgMs": 3715.48,
+    "p50Ms": 3331.99,
+    "p95Ms": 8025.85,
+    "p99Ms": 11787.1,
+    "maxMs": 15895.61,
+    "statuses": {
+      "200": 7610,
+      "302": 304
+    },
+    "requestsPerSecond": 38.86,
+    "maxRequestsInFlight": 301,
+    "cpuHostPercent": 74.01,
+    "cpuHostPeakPercent": 99.09,
+    "logicalCPUs": 6,
+    "hostRamMiB": 16383.48,
+    "initialUsedMiB": 7364.55,
+    "peakUsedMiB": 7461.82,
+    "peakDeltaMiB": 97.27,
+    "db": {
+      "samples": 201,
+      "deadlocks": null,
+      "questions": 197266,
+      "slowThresholdSeconds": 10,
+      "slowQueries": 0,
+      "connections": 7914,
+      "peakConnected": 5,
+      "peakRunning": 6
+    },
+    "endpoints": {
+      "formulir": {
+        "requests": 304,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 2132.56,
+        "p50Ms": 2116.35,
+        "p95Ms": 3864.71,
+        "p99Ms": 4071.82,
+        "maxMs": 4123.75,
+        "statuses": {
+          "200": 304
+        }
+      },
+      "login": {
+        "requests": 304,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 8121.7,
+        "p50Ms": 8268.64,
+        "p95Ms": 14953.62,
+        "p99Ms": 15550.39,
+        "maxMs": 15895.61,
+        "statuses": {
+          "302": 304
+        }
+      },
+      "beranda": {
+        "requests": 304,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 2551.66,
+        "p50Ms": 2562.86,
+        "p95Ms": 4665.23,
+        "p99Ms": 4873.1,
+        "maxMs": 5012.26,
+        "statuses": {
+          "200": 304
+        }
+      },
+      "monitor": {
+        "requests": 32,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 3750.53,
+        "p50Ms": 4764.61,
+        "p95Ms": 7149.2,
+        "p99Ms": 7186.19,
+        "maxMs": 7186.19,
+        "statuses": {
+          "200": 32
+        }
+      },
+      "mulai": {
+        "requests": 300,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 5131.22,
+        "p50Ms": 5150.61,
+        "p95Ms": 9187.67,
+        "p99Ms": 9513.93,
+        "maxMs": 9666.29,
+        "statuses": {
+          "200": 300
+        }
+      },
+      "koneksi": {
+        "requests": 1216,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 3608.36,
+        "p50Ms": 3558.13,
+        "p95Ms": 7092.33,
+        "p99Ms": 7826.29,
+        "maxMs": 8134.11,
+        "statuses": {
+          "200": 1216
+        }
+      },
+      "pengawas-lock": {
+        "requests": 8,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 211.39,
+        "p50Ms": 207.39,
+        "p95Ms": 223.21,
+        "p99Ms": 223.21,
+        "maxMs": 223.21,
+        "statuses": {
+          "200": 8
+        }
+      },
+      "pengawas-code": {
+        "requests": 8,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 281.45,
+        "p50Ms": 246.9,
+        "p95Ms": 348.97,
+        "p99Ms": 348.97,
+        "maxMs": 348.97,
+        "statuses": {
+          "200": 8
+        }
+      },
+      "buka": {
+        "requests": 8,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 300.85,
+        "p50Ms": 203.31,
+        "p95Ms": 404.78,
+        "p99Ms": 404.78,
+        "maxMs": 404.78,
+        "statuses": {
+          "200": 8
+        }
+      },
+      "soal": {
+        "requests": 2100,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 4055.65,
+        "p50Ms": 3972.78,
+        "p95Ms": 7814.13,
+        "p99Ms": 9156.82,
+        "maxMs": 9705.17,
+        "statuses": {
+          "200": 2100
+        }
+      },
+      "gambar": {
+        "requests": 900,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 1226.82,
+        "p50Ms": 1251.41,
+        "p95Ms": 2097.01,
+        "p99Ms": 2425.87,
+        "maxMs": 2609.29,
+        "statuses": {
+          "200": 900
+        }
+      },
+      "simpan": {
+        "requests": 2100,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 3969.82,
+        "p50Ms": 3923.73,
+        "p95Ms": 7591.37,
+        "p99Ms": 8394,
+        "maxMs": 8809.95,
+        "statuses": {
+          "200": 2100
+        }
+      },
+      "kirim-ulang": {
+        "requests": 30,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 4283.69,
+        "p50Ms": 4295.35,
+        "p95Ms": 7762.11,
+        "p99Ms": 8033.91,
+        "maxMs": 8033.91,
+        "statuses": {
+          "200": 30
+        }
+      },
+      "kumpulkan": {
+        "requests": 300,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 4572.26,
+        "p50Ms": 4540.03,
+        "p95Ms": 8563.6,
+        "p99Ms": 9000.85,
+        "maxMs": 9098.96,
+        "statuses": {
+          "200": 300
+        }
+      }
+    }
+  },
+  {
+    "students": 500,
+    "workers": 4,
+    "opcache": true,
+    "complete": true,
+    "problems": [],
+    "durationSeconds": 534.81,
+    "requests": 13134,
+    "errors": 0,
+    "errorPercent": 0,
+    "avgMs": 9855.45,
+    "p50Ms": 7718.88,
+    "p95Ms": 25258.69,
+    "p99Ms": 28863.27,
+    "maxMs": 31635.53,
+    "statuses": {
+      "200": 12630,
+      "302": 504
+    },
+    "requestsPerSecond": 24.56,
+    "maxRequestsInFlight": 501,
+    "cpuHostPercent": 54.01,
+    "cpuHostPeakPercent": 92.98,
+    "logicalCPUs": 6,
+    "hostRamMiB": 16383.48,
+    "initialUsedMiB": 7386.96,
+    "peakUsedMiB": 7413.57,
+    "peakDeltaMiB": 26.61,
+    "db": {
+      "samples": 529,
+      "deadlocks": null,
+      "questions": 348964,
+      "slowThresholdSeconds": 10,
+      "slowQueries": 0,
+      "connections": 13134,
+      "peakConnected": 5,
+      "peakRunning": 6
+    },
+    "endpoints": {
+      "formulir": {
+        "requests": 504,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 3456.78,
+        "p50Ms": 3394.61,
+        "p95Ms": 6294.62,
+        "p99Ms": 6572.11,
+        "maxMs": 6674.17,
+        "statuses": {
+          "200": 504
+        }
+      },
+      "login": {
+        "requests": 504,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 13908.27,
+        "p50Ms": 14195.9,
+        "p95Ms": 25548.74,
+        "p99Ms": 26541.04,
+        "maxMs": 26887.98,
+        "statuses": {
+          "302": 504
+        }
+      },
+      "beranda": {
+        "requests": 504,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 4189.06,
+        "p50Ms": 4150.63,
+        "p95Ms": 7710.33,
+        "p99Ms": 8006.74,
+        "maxMs": 8125.41,
+        "statuses": {
+          "200": 504
+        }
+      },
+      "monitor": {
+        "requests": 32,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 13485.17,
+        "p50Ms": 11974.84,
+        "p95Ms": 29510.71,
+        "p99Ms": 30884.42,
+        "maxMs": 30884.42,
+        "statuses": {
+          "200": 32
+        }
+      },
+      "mulai": {
+        "requests": 500,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 8648.06,
+        "p50Ms": 8720.08,
+        "p95Ms": 15725.24,
+        "p99Ms": 16366.48,
+        "maxMs": 16490.86,
+        "statuses": {
+          "200": 500
+        }
+      },
+      "koneksi": {
+        "requests": 2016,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 11805.09,
+        "p50Ms": 11013.05,
+        "p95Ms": 24257.17,
+        "p99Ms": 27815.44,
+        "maxMs": 29430.35,
+        "statuses": {
+          "200": 2016
+        }
+      },
+      "pengawas-lock": {
+        "requests": 8,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 225.73,
+        "p50Ms": 222.54,
+        "p95Ms": 256.49,
+        "p99Ms": 256.49,
+        "maxMs": 256.49,
+        "statuses": {
+          "200": 8
+        }
+      },
+      "pengawas-code": {
+        "requests": 8,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 287.32,
+        "p50Ms": 253.21,
+        "p95Ms": 339.18,
+        "p99Ms": 339.18,
+        "maxMs": 339.18,
+        "statuses": {
+          "200": 8
+        }
+      },
+      "buka": {
+        "requests": 8,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 286.39,
+        "p50Ms": 193.02,
+        "p95Ms": 383.77,
+        "p99Ms": 383.77,
+        "maxMs": 383.77,
+        "statuses": {
+          "200": 8
+        }
+      },
+      "soal": {
+        "requests": 3500,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 11698.03,
+        "p50Ms": 9908.77,
+        "p95Ms": 27174.27,
+        "p99Ms": 29885.46,
+        "maxMs": 31603.44,
+        "statuses": {
+          "200": 3500
+        }
+      },
+      "gambar": {
+        "requests": 1500,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 3323.71,
+        "p50Ms": 2855.3,
+        "p95Ms": 7306.66,
+        "p99Ms": 7996.62,
+        "maxMs": 8396.52,
+        "statuses": {
+          "200": 1500
+        }
+      },
+      "simpan": {
+        "requests": 3500,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 11403.94,
+        "p50Ms": 9809.71,
+        "p95Ms": 26417.33,
+        "p99Ms": 29689.18,
+        "maxMs": 31635.53,
+        "statuses": {
+          "200": 3500
+        }
+      },
+      "kirim-ulang": {
+        "requests": 50,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 7185.94,
+        "p50Ms": 7022.78,
+        "p95Ms": 13000.87,
+        "p99Ms": 13627.39,
+        "maxMs": 13627.39,
+        "statuses": {
+          "200": 50
+        }
+      },
+      "kumpulkan": {
+        "requests": 500,
+        "errors": 0,
+        "errorPercent": 0,
+        "avgMs": 7630.9,
+        "p50Ms": 7774.67,
+        "p95Ms": 13731.51,
+        "p99Ms": 14264.81,
+        "maxMs": 14392.32,
+        "statuses": {
+          "200": 500
+        }
+      }
+    }
+  }
+]
